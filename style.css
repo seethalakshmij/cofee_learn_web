@@ -1,0 +1,253 @@
+/* ============================================================
+   GLOBAL STYLES
+   These rules apply to the whole page.
+   ============================================================ */
+
+/* The * selector targets every element. We use it to remove
+   default spacing and make sizing easier to predict. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles for the whole page */
+body {
+  font-family: Georgia, 'Times New Roman', serif; /* Readable, classic font */
+  background-color: #fdf6ec;                      /* Warm cream background */
+  color: #3b2a1a;                                 /* Dark brown text */
+  line-height: 1.7;                               /* Space between lines for readability */
+}
+
+/* ============================================================
+   HEADER
+   The top bar with the shop name and navigation links.
+   ============================================================ */
+
+header {
+  background-color: #3b2a1a; /* Dark brown */
+  color: #fdf6ec;             /* Cream text so it shows up on dark background */
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;   /* rem is relative to the root font size; easier to scale */
+  letter-spacing: 2px;
+}
+
+header .tagline {
+  font-style: italic;
+  color: #c9a96e; /* Warm gold colour */
+  margin-top: 5px;
+}
+
+/* Navigation bar inside the header */
+nav {
+  margin-top: 20px;
+}
+
+/* Each navigation link */
+nav a {
+  color: #fdf6ec;
+  text-decoration: none;    /* Remove underline */
+  margin: 0 15px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Change colour when hovering over a nav link */
+nav a:hover {
+  color: #c9a96e;
+}
+
+/* ============================================================
+   HERO SECTION
+   The big welcome area at the top of the page.
+   ============================================================ */
+
+.hero {
+  background-color: #c9a96e; /* Warm gold */
+  color: #3b2a1a;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 600px;    /* Keeps the text from stretching too wide */
+  margin: 0 auto 25px; /* auto left/right centres the element */
+}
+
+/* The "Say Hello" button */
+#greet-btn {
+  background-color: #3b2a1a;
+  color: #fdf6ec;
+  border: none;         /* Remove default browser border */
+  padding: 12px 30px;
+  font-size: 1rem;
+  cursor: pointer;      /* Shows a hand cursor when you hover */
+  border-radius: 4px;
+}
+
+#greet-btn:hover {
+  background-color: #5a3e28; /* Slightly lighter brown on hover */
+}
+
+/* The greeting message shown by JavaScript */
+#greeting-message {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #3b2a1a;
+  min-height: 30px; /* Reserves space so the page doesn't jump when text appears */
+}
+
+/* ============================================================
+   GENERAL SECTION STYLES
+   Rules shared by About, Menu, and Contact sections.
+   ============================================================ */
+
+.section {
+  padding: 60px 20px;
+  max-width: 900px;    /* Limit the width on large screens */
+  margin: 0 auto;      /* Centre the section horizontally */
+}
+
+/* Alternate background colour for sections to create visual separation */
+#about {
+  background-color: #fff8f0;
+  max-width: 100%;
+  padding: 60px 40px;
+}
+
+#about p {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  text-align: center;
+}
+
+/* Section headings */
+.section h2 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #3b2a1a;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #7a5c3e;
+  margin-bottom: 30px;
+}
+
+/* ============================================================
+   MENU GRID
+   A grid layout for the coffee item cards.
+   ============================================================ */
+
+/* CSS Grid automatically arranges cards in columns.
+   repeat(auto-fill, ...) means: fill the row with as many
+   columns as will fit, each at least 200px wide. */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px; /* Space between grid items */
+  margin-top: 20px;
+}
+
+/* Each individual menu card */
+.menu-card {
+  background-color: #fff;
+  border: 1px solid #e0d0be;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+}
+
+.menu-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #3b2a1a;
+}
+
+.menu-card p {
+  font-size: 0.9rem;
+  color: #7a5c3e;
+  margin-bottom: 12px;
+}
+
+/* The price badge */
+.price {
+  display: inline-block;
+  background-color: #c9a96e;
+  color: #3b2a1a;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* ============================================================
+   CONTACT SECTION
+   ============================================================ */
+
+#contact {
+  background-color: #fff8f0;
+  max-width: 100%;
+  padding: 60px 40px;
+}
+
+#contact h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.contact-info {
+  max-width: 500px;
+  margin: 0 auto;  /* Centre the contact info block */
+}
+
+.contact-info p {
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer {
+  background-color: #3b2a1a;
+  color: #c9a96e;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 0.9rem;
+}
+
+/* ============================================================
+   RESPONSIVE STYLES
+   These rules apply only on small screens (under 600px wide).
+   This is what makes the site "mobile-friendly".
+   ============================================================ */
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  /* On small screens, stack the menu cards in a single column */
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}

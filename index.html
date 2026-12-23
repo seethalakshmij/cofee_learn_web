@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- This tells the browser the character encoding to use -->
+  <meta charset="UTF-8" />
+
+  <!-- This makes the page responsive on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- The title that appears on the browser tab -->
+  <title>Brew & Bliss Coffee Shop</title>
+
+  <!-- Link to our CSS file for styling -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==================== HEADER / NAVIGATION ==================== -->
+  <header>
+    <h1>Brew &amp; Bliss</h1>
+    <p class="tagline">Your cozy corner for great coffee</p>
+
+    <!-- Simple navigation links — they jump to sections on the same page -->
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO / WELCOME SECTION ==================== -->
+  <section id="home" class="hero">
+    <h2>Welcome to Brew &amp; Bliss!</h2>
+    <p>We serve freshly brewed coffee made with love, right in the heart of the city.</p>
+
+    <!-- This button is controlled by JavaScript in script.js -->
+    <button id="greet-btn">Say Hello ☕</button>
+
+    <!-- JavaScript will put a message here when the button is clicked -->
+    <p id="greeting-message"></p>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      Brew &amp; Bliss was started in 2018 by two coffee lovers who believed
+      that a great cup of coffee can brighten anyone's day. We source our beans
+      from small, sustainable farms and roast them fresh every week.
+    </p>
+    <p>
+      Whether you're here to work, catch up with a friend, or simply enjoy a
+      quiet moment — we're glad you stopped by.
+    </p>
+  </section>
+
+  <!-- ==================== MENU SECTION ==================== -->
+  <section id="menu" class="section">
+    <h2>Our Menu</h2>
+    <p class="section-subtitle">Simple, honest coffee — nothing complicated.</p>
+
+    <!-- Each menu item is a card with a name, description, and price -->
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <h3>Espresso</h3>
+        <p>A short, strong shot of pure coffee.</p>
+        <span class="price">$2.50</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cappuccino</h3>
+        <p>Espresso with steamed milk and a thick layer of foam.</p>
+        <span class="price">$4.00</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Latte</h3>
+        <p>Smooth espresso blended with lots of steamed milk.</p>
+        <span class="price">$4.50</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cold Brew</h3>
+        <p>Coffee steeped overnight for a smooth, chilled drink.</p>
+        <span class="price">$5.00</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Mocha</h3>
+        <p>Espresso with chocolate and steamed milk. A sweet treat.</p>
+        <span class="price">$5.00</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <div class="contact-info">
+      <p>📍 <strong>Address:</strong> 42 Maple Street, Coffee Town, CA 90210</p>
+      <p>📞 <strong>Phone:</strong> (555) 123-4567</p>
+      <p>✉️ <strong>Email:</strong> hello@brewandbliss.com</p>
+      <p>🕒 <strong>Hours:</strong> Monday – Friday: 7am – 7pm | Saturday – Sunday: 8am – 6pm</p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <p>&copy; 2024 Brew &amp; Bliss Coffee Shop. Made with ☕ and love.</p>
+  </footer>
+
+  <!-- Link to our JavaScript file — placed at the bottom so the HTML loads first -->
+  <script src="script.js"></script>
+
+</body>
+</html>
